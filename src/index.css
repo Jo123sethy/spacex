@@ -1,0 +1,326 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+body{
+  background-color: rgb(48, 46, 46);
+}
+.navbar {
+width: 100%;            
+height: 80px;             
+padding: 0 20px;           
+display: flex;              
+align-items: center;       
+justify-content: space-between;   
+position: absolute;            
+top: 0;                    
+left: 0;                    
+z-index: 1000; 
+}
+
+.sideicon{
+  height: 25px;
+  width: 5px;
+  display: flex;
+  padding: 2px;
+}
+.logo {
+  width: 15%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.list-container {
+  height: 100%;
+  width: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 0 20px;
+}
+
+.list-container p {
+  color: #fff;
+  font-family: 'Arial', sans-serif;
+  font-weight: 200;
+  cursor: pointer;
+  margin: 0;
+  transition: color 0.3s , transform 0.2s;
+  letter-spacing: 0px;
+}
+
+.list-container p:hover {
+  color: #eb3208;
+  transform: scale(1.05);
+  text-decoration: none;
+}
+
+.shop {
+  width: 5%;
+  height: 100%;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.shop:hover{
+  text-decoration: underline;
+  color: whitesmoke;
+}
+.card img{
+  width: 100%;
+  height: 850px;
+  object-fit: cover;
+  display: block;
+}
+.bg-video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+
+.img-container {
+  position: relative;
+  width: 100%;
+  height: auto;
+}
+
+.overlay {
+  position: absolute;
+  top: 56%;
+  left: 10%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.overlay h2 {
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.overlay p {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.btn button {
+  position: relative;
+  padding: 10px 20px;
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  overflow: hidden;
+  z-index: 1;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.btn button::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: white;
+  transform: translateY(+100%);
+  transition: transform 0.3s ease;
+  z-index: -1;
+}
+
+.btn button:hover::after {
+  transform: translateY(0);
+}
+
+.btn button:hover {
+  color: black;
+  background-color: white;
+}
+
+
+
+.details {
+  background-color: #000;        
+  color: #fff;                   
+  display: flex;
+  justify-content: center;       
+  align-items: center;
+  gap: 5rem;                      
+  padding: 20px 0;               
+  font-family: 'Arial', sans-serif;
+  font-size: 14px;
+  border-top: 1px solid #333;     
+}
+.details h4 {
+  margin: 0;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+.details a{
+  text-decoration: none;
+}
+.details h4:hover {
+  color: #f24b4b;                   
+}
+
+
+
+@media (max-width: 1024px) {
+  .logo {
+    font-size: 1.3rem;
+  }
+
+  .list-container {
+    width: 75%;
+    padding: 0 10px;
+  }
+
+  .list-container p {
+    font-size: 14px;
+  }
+
+  .shop {
+    font-size: 0.9rem;
+  }
+
+  .overlay h2 {
+    font-size: 20px;
+  }
+
+  .overlay p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  /* .card img{
+    width: 100px;
+    height: 100px;
+    
+  } */
+  .list-container {
+    display: none; 
+  }
+
+  .sideicon{
+    display: none; 
+  }
+  .shop{
+    display: none; 
+  }
+
+  .logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.3rem;
+  }
+
+  .logo img {
+    width: 50%; 
+    height: auto;
+  }
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+  }
+
+  .logo {
+    width: 100%;
+    justify-content: center;
+    margin-bottom: 10px;
+  }
+
+  .list-container {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .list-container p {
+    font-size: 13px;
+  }
+
+  .shop {
+    width: 100%;
+    justify-content: center;
+    margin-top: 10px;
+  }
+
+  .overlay {
+    top: 40%;
+    left: 10%;
+    padding: 8px; 
+  }
+
+  .overlay h2 {
+    font-size: 14px; 
+  }
+
+  .overlay p {
+    font-size: 11px; 
+  }
+
+  .btn button {
+    font-size: 13px;
+    padding: 8px 16px;
+  }
+
+  .details {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .overlay h2 {
+    font-size: 16px;
+  }
+
+  .overlay p {
+    font-size: 12px;
+  }
+
+  .btn button {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+
+  .list-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .list-container p {
+    font-size: 12px;
+  }
+
+  .shop {
+    font-size: 0.8rem;
+  }
+
+  .logo {
+    font-size: 1.2rem;
+  }
+}
